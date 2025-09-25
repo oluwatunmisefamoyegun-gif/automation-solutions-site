@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Automation Solutions Ltd.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #0055a5;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    form {
+      background: #f4f4f4;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    form button {
+      background: #0055a5;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Automation Solutions Ltd.</h1>
+    <p>Driving Innovation Through Technology</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#ceo">CEO Speech</a>
+    <a href="#contact">Contact</a>
+    <a href="#lead">Web-to-Lead</a>
+    <a href="#case">Web-to-Case</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Automation Solutions Ltd. was founded to empower businesses with tailored technology solutions. 
+       We provide automation software, process optimization, and CRM implementations that help companies 
+       streamline operations, improve efficiency, and scale with confidence.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <ul>
+      <li>CRM Integration</li>
+      <li>Process Automation Tools</li>
+      <li>Data Analytics Solutions</li>
+      <li>Cloud Migration Services</li>
+    </ul>
+  </section>
+
+  <section id="ceo">
+    <h2>Message from Our CEO</h2>
+    <p>“At Automation Solutions Ltd., we believe in making technology simple, powerful, 
+       and accessible to every business. Our mission is to drive innovation while ensuring 
+       efficiency and sustainability for the organizations we serve.”</p>
+  </section>
+
+  <section id="lead">
+    <h2>Web-to-Lead Form</h2>
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8" method="POST">
+      <!-- Replace with your Salesforce Org ID -->
+      <input type="hidden" name="oid" value="YOUR_ORG_ID_HERE">
+      <input type="hidden" name="retURL" value="http://www.automationsolutions.com/thankyou.html">
+
+      <label for="first_name">First Name</label>
+      <input type="text" name="first_name" id="first_name" required>
+
+      <label for="last_name">Last Name</label>
+      <input type="text" name="last_name" id="last_name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="company">Company</label>
+      <input type="text" name="company" id="company" required>
+
+      <button type="submit">Submit Lead</button>
+    </form>
+  </section>
+
+  <section id="case">
+    <h2>Web-to-Case Form</h2>
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToCase?encoding=UTF-8" method="POST">
+      <!-- Replace with your Salesforce Org ID -->
+      <input type="hidden" name="orgid" value="YOUR_ORG_ID_HERE">
+      <input type="hidden" name="retURL" value="http://www.automationsolutions.com/casethankyou.html">
+
+      <label for="name">Full Name</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" name="subject" id="subject" required>
+
+      <label for="description">Description</label>
+      <textarea name="description" id="description" required></textarea>
+
+      <button type="submit">Submit Case</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@automationsolutions.com</p>
+    <p>Phone: +44 1234 567890</p>
+    <p>Address: Uxbridge, United Kingdom</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Automation Solutions Ltd. | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
